@@ -50,5 +50,25 @@
   "unchanged_sha256": {
     "LICENSE": "b4b7101b396ed86093656c4ccfa7174775c9dad8abcf6026e8efbd2088f4ae54",
     "skills/create-plugin/SKILL.md": "3fdf299178cb2bfa3a0fc77d9789ae8f582e234a94bb44fd2ba6eb3c402c61e3"
-  }
+  },
+  "money_model_skills": {
+    "mm-unit-economics": "MM_UNIT_ECONOMICS.md",
+    "mm-attraction-incentives": "MM_ATTRACTION_INCENTIVES.md",
+    "mm-attraction-framing": "MM_ATTRACTION_FRAMING.md",
+    "mm-upsell-offers": "MM_UPSELLS.md",
+    "mm-anchor-rollover-upsells": "MM_ANCHOR_ROLLOVER.md",
+    "mm-payment-downsells": "MM_PAYMENT_DOWNSELLS.md",
+    "mm-feature-downsell": "MM_FEATURE_DOWNSELL.md",
+    "mm-continuity-offers": "MM_CONTINUITY.md",
+    "mm-billing-retention": "MM_BILLING_RETENTION.md",
+    "mm-build-money-model": "MM_MONEY_MODEL.md",
+    "mm-money-model-audit": "MM_AUDIT.md"
+  },
+  "money_model_agents": [
+    "money-model-orchestrator",
+    "sub-mm-economics",
+    "sub-mm-attraction",
+    "sub-mm-ascension",
+    "sub-mm-continuity"
+  ]
 }

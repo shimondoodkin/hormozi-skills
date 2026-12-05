@@ -50,5 +50,49 @@
   "unchanged_sha256": {
     "LICENSE": "b4b7101b396ed86093656c4ccfa7174775c9dad8abcf6026e8efbd2088f4ae54",
     "skills/create-plugin/SKILL.md": "3fdf299178cb2bfa3a0fc77d9789ae8f582e234a94bb44fd2ba6eb3c402c61e3"
+  },
+  "leads_module": {
+    "entry_skill": "leads-orchestrator",
+    "method_skills": {
+      "leads-roadmap": "LEADS_ROADMAP",
+      "leads-lead-magnet": "LEAD_MAGNET",
+      "leads-warm-outreach": "WARM_OUTREACH",
+      "leads-content": "CONTENT_PLAN",
+      "leads-cold-outreach": "COLD_OUTREACH",
+      "leads-paid-ads": "PAID_ADS",
+      "leads-more-better-new": "SCALE_PLAN",
+      "leads-advertising-plan": "ADVERTISING_PLAN",
+      "leads-referrals": "REFERRALS",
+      "leads-employees": "LEAD_TEAM",
+      "leads-agencies": "AGENCY_PLAN",
+      "leads-affiliates": "AFFILIATES",
+      "leads-launch": "LAUNCH_PLAN"
+    },
+    "agents": {
+      "leads-orchestrator": [],
+      "sub-leads-foundation": [
+        "leads-roadmap",
+        "leads-lead-magnet"
+      ],
+      "sub-leads-channels": [
+        "leads-warm-outreach",
+        "leads-content",
+        "leads-cold-outreach",
+        "leads-paid-ads"
+      ],
+      "sub-leads-scale": [
+        "leads-more-better-new",
+        "leads-advertising-plan"
+      ],
+      "sub-leads-getters": [
+        "leads-referrals",
+        "leads-employees",
+        "leads-agencies",
+        "leads-affiliates",
+        "leads-launch"
+      ]
+    },
+    "summary_output": "LEADS_SUMMARY",
+    "key_points": "skills/leads-orchestrator/references/leads-key-points.md"
   }
 }

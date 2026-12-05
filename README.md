@@ -223,6 +223,41 @@ The orchestrator selects tasks based on the owner's stage. It requests native sp
 
 ---
 
+## 📣 $100M Leads Module
+
+A second, independent pipeline built from Alex Hormozi's *$100M Leads*: how to get engaged leads with the Core Four (warm outreach, free content, cold outreach, paid ads), scale them with More-Better-New and the Rule of 100, and add lead getters (customers, employees, agencies, affiliates). Every method skill carries the same Evidence & Authority Preflight. The book principles are paraphrased in `skills/leads-orchestrator/references/leads-key-points.md`.
+
+Start with: *"I need more leads. Help me figure out what to do first."* or call one skill directly, such as `/leads-warm-outreach`. If `output/OFFER.md` exists from the offer pipeline, the leads orchestrator reuses it.
+
+| Skill | Purpose |
+|-------|---------|
+| `leads-orchestrator` | Entry point: one question at a time, stage A-E, runs only the needed stages → `LEADS_SUMMARY.md` |
+| `leads-roadmap` | Core Four grid, roadmap level and the one bottleneck → `LEADS_ROADMAP.md` |
+| `leads-lead-magnet` | Narrow problem, magnet type and delivery, name tests, two-part CTA → `LEAD_MAGNET.md` |
+| `leads-warm-outreach` | Contact list, personalized openers, referral-style offer, free-first ramp → `WARM_OUTREACH.md` |
+| `leads-content` | Hook-Retain-Reward units, topic bank, give-to-ask plan, platform strategy → `CONTENT_PLAN.md` |
+| `leads-cold-outreach` | Lists, personalization, big fast value, volume and unit economics → `COLD_OUTREACH.md` |
+| `leads-paid-ads` | Targeting, callout-value-CTA ads, test/scale budgets, LTGP:CAC, client-financed acquisition → `PAID_ADS.md` |
+| `leads-more-better-new` | Rule of 100, funnel constraint, weekly split tests, what to add next → `SCALE_PLAN.md` |
+| `leads-advertising-plan` | One-page daily plan, Rule of 100 or Open to Goal → `ADVERTISING_PLAN.md` |
+| `leads-referrals` | Referral rate vs churn, goodwill levers, seven ways to ask → `REFERRALS.md` |
+| `leads-employees` | Recruit with the internal Core Four, Document-Demonstrate-Duplicate, lead-team ROI → `LEAD_TEAM.md` |
+| `leads-agencies` | Learn-then-insource agency model and selection scorecard → `AGENCY_PLAN.md` |
+| `leads-affiliates` | Find, qualify, pay (tiered max CAC), launch and integrate affiliates → `AFFILIATES.md` |
+| `leads-launch` | Whisper-tease-shout launch calendar and asset kit → `LAUNCH_PLAN.md` |
+
+```
+leads-orchestrator
+├── sub-leads-foundation → LEADS_ROADMAP.md + LEAD_MAGNET.md
+├── sub-leads-channels   → WARM_OUTREACH.md + CONTENT_PLAN.md + COLD_OUTREACH.md + PAID_ADS.md
+├── sub-leads-scale      → SCALE_PLAN.md + ADVERTISING_PLAN.md
+└── sub-leads-getters    → REFERRALS.md + LEAD_TEAM.md + AGENCY_PLAN.md + AFFILIATES.md + LAUNCH_PLAN.md
+```
+
+**Dependency order:** foundation → channels → (scale ∥ getters). The leads module writes plans and drafts only; it never sends, posts or buys ads. It does not use the offer pipeline's run records or checker, which govern offer terms.
+
+---
+
 ## ⚙️ How It Works
 
 1. **Intake** — give the orchestrator anything: a raw idea, existing offer, brain dump, or sales page
@@ -238,8 +273,8 @@ The orchestrator selects tasks based on the owner's stage. It requests native sp
 
 ```
 hormozi-skills/
-├── skills/     # 20 directories: 18 business methods + orchestrator + create-plugin
-├── agents/     # Orchestrator + 5 subagents
+├── skills/     # 18 offer methods + orchestrator + create-plugin; 13 leads-* methods + leads-orchestrator
+├── agents/     # Offer orchestrator + 5 subagents; leads-orchestrator + 4 sub-leads-* subagents
 ├── references/ # Shared workflow, evidence and feasibility contracts
 ├── contracts/  # JSON schemas for run records
 ├── scripts/    # check_outputs.py local acceptance checks

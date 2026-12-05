@@ -1,7 +1,7 @@
 {
   "name": "hormozi-skills",
   "version": "1.1.1",
-  "description": "Grand Slam Offer framework: 17 business skills plus the create-plugin helper and a one-chat orchestrator entry, based on Alex Hormozi's methodology.",
+  "description": "Grand Slam Offer framework: 17 business skills plus the create-plugin helper and a one-chat orchestrator entry, plus a $100M Leads module (13 leads skills and a leads-orchestrator entry), based on Alex Hormozi's methodology.",
   "author": {
     "name": "Alessandro Smedile"
   },

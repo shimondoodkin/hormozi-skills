@@ -1,4 +1,5 @@
 """Declared A-E task/receipt dependency checks, run against real task graphs and file bytes."""
+import json
 import re
 import shutil
 import tempfile
@@ -253,6 +254,9 @@ LEGACY_OUTPUTS = {
     "PITCH", "HOOKS", "LANDING_PAGE", "SUMMARY", "CHECKPOINT", "QA_REPORT",
     "CRO_REVIEW",  # Additive root-authored diagnostic artifact, not a new task role.
 }
+# Additive $100M Leads module: its own output names, pinned in the inventory fixture.
+_LEADS = json.loads((REPO / "tests" / "fixtures" / "expected_inventory.json").read_text(encoding="utf-8"))["leads_module"]
+LEGACY_OUTPUTS |= set(_LEADS["method_skills"].values()) | {_LEADS["summary_output"]}
 
 
 class TestAdaptersResolve(unittest.TestCase):

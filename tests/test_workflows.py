@@ -257,6 +257,12 @@ LEGACY_OUTPUTS = {
 # Additive $100M Leads module: its own output names, pinned in the inventory fixture.
 _LEADS = json.loads((REPO / "tests" / "fixtures" / "expected_inventory.json").read_text(encoding="utf-8"))["leads_module"]
 LEGACY_OUTPUTS |= set(_LEADS["method_skills"].values()) | {_LEADS["summary_output"]}
+# $100M Money Models module: one owner per file (see tests/test_money_models.py).
+LEGACY_OUTPUTS |= {
+    "MM_UNIT_ECONOMICS", "MM_AUDIT", "MM_MONEY_MODEL", "MM_ATTRACTION_INCENTIVES", "MM_ATTRACTION_FRAMING",
+    "MM_UPSELLS", "MM_ANCHOR_ROLLOVER", "MM_PAYMENT_DOWNSELLS", "MM_FEATURE_DOWNSELL", "MM_CONTINUITY",
+    "MM_BILLING_RETENTION", "MONEY_MODEL_SUMMARY",
+}
 
 
 class TestAdaptersResolve(unittest.TestCase):

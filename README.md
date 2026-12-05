@@ -258,6 +258,45 @@ leads-orchestrator
 
 ---
 
+## 💰 $100M Money Models module
+
+Sequences offers so a new customer's **first-30-day gross profit covers what it cost to acquire them** (from *$100M Money Models*: attraction → upsell → downsell → continuity). Start with `money-model-orchestrator`, or call any `mm-` skill on its own. Price, guarantee, refund and contract changes stay proposals until the owner approves them; unknown costs stay unknown.
+
+| Skill | Purpose | Output |
+|-------|---------|--------|
+| `mm-unit-economics` | CAC vs 30-day gross profit, offers by type, next-problem chain | `MM_UNIT_ECONOMICS.md` |
+| `mm-attraction-incentives` | Win Your Money Back, Giveaways | `MM_ATTRACTION_INCENTIVES.md` |
+| `mm-attraction-framing` | Decoy Offer, Buy X Get Y Free, Pay Less Now or Pay More Later | `MM_ATTRACTION_FRAMING.md` |
+| `mm-upsell-offers` | Classic and Menu upsells | `MM_UPSELLS.md` |
+| `mm-anchor-rollover-upsells` | Anchor and Rollover upsells, win-backs | `MM_ANCHOR_ROLLOVER.md` |
+| `mm-payment-downsells` | Payment Plan ladder, Trial with Penalty | `MM_PAYMENT_DOWNSELLS.md` |
+| `mm-feature-downsell` | Lower the price by changing what they get | `MM_FEATURE_DOWNSELL.md` |
+| `mm-continuity-offers` | Continuity Bonus, Continuity Discount, Waived Fee | `MM_CONTINUITY.md` |
+| `mm-billing-retention` | Billing cadence, failed payments, cancellation and exit conversations | `MM_BILLING_RETENTION.md` |
+| `mm-build-money-model` | Assemble the sequence in stages, 30-day feasibility, rollout order | `MM_MONEY_MODEL.md` |
+| `mm-money-model-audit` | Checklist audit of an existing model, ranked fixes | `MM_AUDIT.md` |
+| `money-model-orchestrator` | One-question-at-a-time entry point for the whole module | `MONEY_MODEL_SUMMARY.md` |
+
+```
+money-model-orchestrator
+├── sub-mm-economics   → MM_UNIT_ECONOMICS.md + MM_AUDIT.md (first), MM_MONEY_MODEL.md (last)
+├── sub-mm-attraction  → MM_ATTRACTION_INCENTIVES.md / MM_ATTRACTION_FRAMING.md
+├── sub-mm-ascension   → MM_UPSELLS.md, MM_ANCHOR_ROLLOVER.md, MM_PAYMENT_DOWNSELLS.md, MM_FEATURE_DOWNSELL.md
+└── sub-mm-continuity  → MM_CONTINUITY.md / MM_BILLING_RETENTION.md
+```
+
+| Agent | Role |
+|-------|------|
+| `money-model-orchestrator` | Interviews the owner, detects stage A–E, runs only the needed stages, writes `MONEY_MODEL_SUMMARY.md` |
+| `sub-mm-economics` | Unit economics, audit, final assembly and feasibility |
+| `sub-mm-attraction` | Attraction offers |
+| `sub-mm-ascension` | Upsells, then downsells |
+| `sub-mm-continuity` | Continuity offers and billing/retention |
+
+**Dependency order:** unit economics → attraction → upsell/downsell → continuity → assembly. It can read an existing `OFFER.md` / `PRICING.md` from the offer workflow once the owner confirms they are current. The method summary lives in `skills/money-model-orchestrator/references/money-models-key-points.md` (paraphrased; no book text).
+
+---
+
 ## ⚙️ How It Works
 
 1. **Intake** — give the orchestrator anything: a raw idea, existing offer, brain dump, or sales page
@@ -273,8 +312,8 @@ leads-orchestrator
 
 ```
 hormozi-skills/
-├── skills/     # 18 offer methods + orchestrator + create-plugin; 13 leads-* methods + leads-orchestrator
-├── agents/     # Offer orchestrator + 5 subagents; leads-orchestrator + 4 sub-leads-* subagents
+├── skills/     # 18 offer methods + orchestrator + create-plugin; 13 leads-* methods + leads-orchestrator; 11 mm-* methods + money-model-orchestrator
+├── agents/     # Offer orchestrator + 5 subagents; leads-orchestrator + 4 sub-leads-*; money-model-orchestrator + 4 sub-mm-*
 ├── references/ # Shared workflow, evidence and feasibility contracts
 ├── contracts/  # JSON schemas for run records
 ├── scripts/    # check_outputs.py local acceptance checks

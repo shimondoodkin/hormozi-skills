@@ -11,7 +11,7 @@
     {
       "name": "hormozi-skills",
       "source": "./",
-      "description": "Grand Slam Offer framework plus a $100M Leads module. Skills and agents for market research, offer building, value optimization, pricing, positioning, hooks, landing page copy, lead magnets, outreach, content, paid ads, referrals and affiliates — based on Alex Hormozi's methodology.",
+      "description": "Grand Slam Offer framework plus $100M Leads and $100M Money Models modules. Skills and agents for market research, offer building, value optimization, pricing, positioning, hooks, landing page copy, lead magnets, outreach, content, paid ads, referrals, affiliates and offer sequencing — based on Alex Hormozi's methodology.",
       "version": "1.1.1",
       "author": {
         "name": "Alex Smedile"

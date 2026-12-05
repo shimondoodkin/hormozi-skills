@@ -253,6 +253,12 @@ LEGACY_OUTPUTS = {
     "PITCH", "HOOKS", "LANDING_PAGE", "SUMMARY", "CHECKPOINT", "QA_REPORT",
     "CRO_REVIEW",  # Additive root-authored diagnostic artifact, not a new task role.
 }
+# $100M Money Models module: one owner per file (see tests/test_money_models.py).
+LEGACY_OUTPUTS |= {
+    "MM_UNIT_ECONOMICS", "MM_AUDIT", "MM_MONEY_MODEL", "MM_ATTRACTION_INCENTIVES", "MM_ATTRACTION_FRAMING",
+    "MM_UPSELLS", "MM_ANCHOR_ROLLOVER", "MM_PAYMENT_DOWNSELLS", "MM_FEATURE_DOWNSELL", "MM_CONTINUITY",
+    "MM_BILLING_RETENTION", "MONEY_MODEL_SUMMARY",
+}
 
 
 class TestAdaptersResolve(unittest.TestCase):

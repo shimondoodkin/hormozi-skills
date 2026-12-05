@@ -2,6 +2,8 @@
 
 These six synthetic fixtures are the unchanged prompts and rubrics used for the original/fork comparison. IDs: a contradictory sources; b focused hooks; c mature B2B; d sparse idea; e strong proof; f weak existing offer. They are test data, not commercial copy.
 
+`mm` is an additional synthetic fixture for the $100M Money Models module (a dog-grooming business that needs 30-day gross profit to cover CAC); it is not part of the original/fork comparison.
+
 With Claude Code 2.1.311, run from the candidate root (shell-disallowed file-tool mode used on Windows):
 
 ```sh

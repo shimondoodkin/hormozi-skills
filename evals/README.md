@@ -15,3 +15,5 @@ Set `CLAUDE_CODE_EFFORT_LEVEL=medium` in the process environment. One generation
 For a controlled baseline comparison, export commit `910545c278d999cff14fd6d543f3df34ec0bbe4d` to a separate temporary content directory (no Git checkout is needed), copy this same fixture directory there, and run the same command/settings. Keep source pins and fixture hashes. Do not change a rubric merely to pass a candidate.
 
 Revision-specific inputs, output text, observed costs and native Codex proof are under `docs/qa/r1/`; the requirement matrix distinguishes observed, simulated and unverified results. These examples establish no conversion benefit or general model superiority.
+
+`leads/` is an additive synthetic fixture for the $100M Leads module (early-stage lead plan for the same fictional business). It has no baseline run and no recorded results yet.

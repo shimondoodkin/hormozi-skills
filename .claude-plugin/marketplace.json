@@ -4,14 +4,14 @@
     "name": "Alessandro Smedile"
   },
   "metadata": {
-    "description": "Hormozi-inspired offer system — 19 skills and 6 agents for building Grand Slam Offers, pricing strategy, positioning, and full sales funnels.",
+    "description": "Hormozi-inspired offer and lead-generation system — 19 offer skills and 6 agents for building Grand Slam Offers, pricing strategy, positioning, and full sales funnels, plus a $100M Leads module with 14 skills and 5 agents.",
     "version": "1.1.1"
   },
   "plugins": [
     {
       "name": "hormozi-skills",
       "source": "./",
-      "description": "Grand Slam Offer framework. Skills and agents for market research, offer building, value optimization, pricing, positioning, hooks, and landing page copy — based on Alex Hormozi's methodology. Includes a $100M Money Models module for offer sequencing.",
+      "description": "Grand Slam Offer framework plus $100M Leads and $100M Money Models modules. Skills and agents for market research, offer building, value optimization, pricing, positioning, hooks, landing page copy, lead magnets, outreach, content, paid ads, referrals, affiliates and offer sequencing — based on Alex Hormozi's methodology.",
       "version": "1.1.1",
       "author": {
         "name": "Alex Smedile"
@@ -27,7 +27,10 @@
         "positioning",
         "marketing",
         "funnel",
-        "grand-slam-offer"
+        "grand-slam-offer",
+        "leads",
+        "lead-generation",
+        "100m-leads"
       ],
       "category": "business"
     }

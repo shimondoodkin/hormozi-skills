@@ -1,7 +1,7 @@
 {
   "name": "hormozi-skills",
   "version": "1.1.1",
-  "description": "Grand Slam Offer framework. 19 skills (18 originals plus a one-chat orchestrator entry) and 6 agents for market research, offer building, value optimization, pricing, positioning, hooks, and landing page copy - based on Alex Hormozi's methodology. Includes a $100M Money Models module (mm- skills, money-model-orchestrator) for sequencing attraction, upsell, downsell and continuity offers.",
+  "description": "Grand Slam Offer framework plus $100M Leads and $100M Money Models modules. 19 offer skills (18 originals plus a one-chat orchestrator entry) and 6 agents for market research, offer building, value optimization, pricing, positioning, hooks, and landing page copy; 14 leads skills and 5 agents for lead magnets, warm and cold outreach, content, paid ads, scaling, referrals, employees, agencies and affiliates; a Money Models module (mm- skills, money-model-orchestrator) for sequencing attraction, upsell, downsell and continuity offers - based on Alex Hormozi's methodology.",
   "author": {
     "name": "Alessandro Smedile"
   },
@@ -16,6 +16,9 @@
     "positioning",
     "marketing",
     "funnel",
-    "grand-slam-offer"
+    "grand-slam-offer",
+    "leads",
+    "lead-generation",
+    "100m-leads"
   ]
 }
